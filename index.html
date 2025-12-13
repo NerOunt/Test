@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;700&display=swap" rel="stylesheet">
+    <script src="C:\Users\bodya\WebstormProjects\jquery-3.6.4.min.js"></script>
+</head>
+<body>
+<div class="form">
+<form>
+    <fieldset class="wrapper" id="wrapper">
+        <legend>Developer form</legend>
+        <div class="field" id="field1">
+            <label for="name">Name</label>
+            <div class="field-wrapper">
+            <input type="text" id="name" required onblur="ValidateForm(this.id)">
+                <img src="accept.png" class="not-validated" id="name-check-image">
+                </div>
+        </div>
+
+        <div class="field">
+            <label for="lastname">Family Name</label>
+            <div class="field-wrapper">
+            <input type="text" id="lastname" required onblur="ValidateForm(this.id)">
+                <img src="accept.png" class="not-validated" id="lastname-check-image">
+            </div>
+        </div>
+
+        <div class="field">
+            <label for="secondname">Second Name</label>
+            <div class="field-wrapper">
+            <input type="text" id="secondname" onblur="ValidateForm(this.id)">
+                <img src="accept.png" class="not-validated" id="secondname-check-image">
+            </div>
+        </div>
+
+        <div class="field">
+            <label for="email">Email</label>
+            <div class="field-wrapper">
+            <input type="text" id="email" required onblur="ValidateForm(this.id)">
+                <img src="accept.png" class="not-validated" id="email-check-image">
+            </div>
+        </div>
+
+        <div class="field">
+            <label for="login">Login</label>
+            <div class="field-wrapper">
+            <input type="text" id="login" required>
+            </div>
+        </div>
+
+        <div class="field">
+            <label for="password">Password</label>
+            <div class="field-wrapper">
+            <input type="password" id="password" required onblur="ValidateForm(this.id)">
+                <img src="accept.png" class="not-validated" id="password-image">
+            </div>
+        </div>
+
+        <div class="field">
+            <label for="password-check">Confirm password</label>
+            <div class="field-wrapper">
+            <input type="password" id="password-check" required onblur="ValidateForm(this.id)">
+                <img src="accept.png" class="not-validated" id="password-check-image">
+            </div>
+        </div>
+
+        <div class="field">
+            <label for="specialization">Level</label>
+            <select name="specialization" id="specialization" size="1">
+                <option value="Intern">Intern</option>
+                <option value="Junior">Junior</option>
+                <option value="Middle">Middle</option>
+                <option value="Senior">Senior</option>
+            </select>
+        </div>
+    </fieldset>
+    <fieldset class="wrapper-checkbox">
+        <div class="checkbox">
+            <p>Programming languages</p>
+            <div>
+            <input class="checkbox" type="checkbox" name="C#" id="C#">
+                <label for="C#">C#</label>
+            </div>
+            <div>
+                <input class="checkbox" type="checkbox" name="C++" id="C++">
+                <label for="C++">C++</label>
+            </div>
+            <div>
+                <input class="checkbox" type="checkbox" name="JS" id="JavaScript">
+                <label for="JavaScript">JavaScript</label>
+            </div>
+            <div id="final">
+                <input class="checkbox" type="checkbox" name="Python" id="Python">
+                <label for="Python">Python</label>
+            </div>
+        </div>
+    </fieldset>
+    <input class="submit" type="submit">
+    <input class="reset" type="reset">
+</form>
+</div>
+</body>
+</html>

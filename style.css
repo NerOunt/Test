@@ -1,0 +1,168 @@
+body{
+    background: linear-gradient(90deg, #FDBB2D 0%, #22C1C3 50%);
+}
+
+
+legend, label{
+    position: relative;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: #23adaf;
+}
+
+#final{
+    margin-bottom: 20px;
+}
+
+p{
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: #23adaf;
+}
+
+legend{
+    font-size: 30px;
+    top:20px;
+    margin-bottom: 20px;
+    z-index: 1;
+}
+
+.circle{
+    position: absolute;
+    border-radius: 50%;
+    height: 150px;
+    width: 150px;
+    background: rgba(255, 255, 255, 0.41);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(4.7px);
+    -webkit-backdrop-filter: blur(4.7px);
+    border: 1px solid rgba(255, 255, 255, 0.49);
+}
+
+#circle-1{
+    top:200px;
+    left: 270px;
+    z-index: -1;
+}
+
+#circle-2{
+    top:10px;
+    right: 400px;
+    z-index: 1;
+}
+
+#circle-3{
+    top: 270px;
+    right: 440px;
+}
+
+#circle-4{
+    top:450px;
+    left:350px;
+}
+
+#circle-5{
+    top:600px;
+    right:400px;
+}
+
+.wrapper, .wrapper-checkbox{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 400px;
+    background: rgba(255, 255, 255, 0.41);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(4.7px);
+    -webkit-backdrop-filter: blur(4.7px);
+    border: 1px solid rgba(255, 255, 255, 0.49);
+}
+
+.wrapper-checkbox{
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+}
+
+.form{
+    display: flex;
+    justify-content: center;
+}
+
+fieldset{
+    width: 500px;
+    margin: 30px;
+}
+
+input, option, select{
+    border-radius: 5px;
+    width: 300px;
+    height: 20px;
+    background: rgba(255, 255, 255, 0.5);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(4.7px);
+    -webkit-backdrop-filter: blur(4.7px);
+    border: 1px solid rgba(255, 255, 255, 0.49);
+    font-family: 'Poppins', sans-serif;
+    color: #23adaf;
+}
+
+.not-validated{
+    display: none;
+}
+
+.validated{
+    display: flex;
+    width: 20px;
+    height: 20px;
+    margin: 10px;
+}
+
+.field-wrapper{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.field{
+    min-width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin: 10px;
+}
+
+
+input:focus{
+    outline-color: #22C1C3FF;
+}
+
+input.checkbox{
+    background: none;
+    width: 20px;
+    height: 20px
+;
+}
+
+input.submit{
+    margin-left:30px;
+    width: 200px;
+    height: 20px;
+}
+
+input.reset{
+    margin:5px;
+    width: 200px;
+    height: 20px;
+}
+
+
+
+
+
